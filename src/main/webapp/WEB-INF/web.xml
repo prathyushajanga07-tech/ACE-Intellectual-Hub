@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="http://xmlns.jcp.org/xml/ns/javaee" version="3.1">
+
+    <!-- Welcome Page -->
+    <welcome-file-list>
+        <welcome-file>pages/libraryRules.html</welcome-file>
+        <welcome-file>pages/login.html</welcome-file>
+    </welcome-file-list>
+
+    <!-- Custom 404 Error -->
+    <error-page>
+        <error-code>404</error-code>
+        <location>/bookNotFound.html</location>
+    </error-page>
+
+    <!-- Session Timeout = 2 minutes -->
+    <session-config>
+        <session-timeout>2</session-timeout>
+    </session-config>
+
+</web-app>
